@@ -1,4 +1,7 @@
-groq
+google-generativeai
 python-dotenv
-requests
-numpy
+google-genai
+
+
+
+
